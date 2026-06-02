@@ -1,0 +1,32 @@
+{
+  "name": "studyflow",
+  "version": "0.1.0",
+  "description": "StudyFlow 学习任务管理系统 - 软件构造实验项目",
+  "main": "src/interfaces/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/interfaces/cli.js",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src/**/*.js",
+    "format": "prettier --write src/**/*.js",
+    "lint:fix": "eslint src/**/*.js --fix"
+  },
+  "keywords": [
+    "studyflow",
+    "task-management",
+    "vibe-coding",
+    "software-construction"
+  ],
+  "author": "Student",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
